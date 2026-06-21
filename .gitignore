@@ -1,0 +1,40 @@
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.nupkg
+
+# User-specific files
+*.rsuser
+*.dbmdl
+*.dbproj.schemaview
+
+# EF Core Migrations
+**/Migrations/*.Designer.cs
+**/Migrations/*.cs
+!**/Migrations/ApplicationDbContextModelSnapshot.cs
+
+# wwwroot generated
+wwwroot/lib/
+wwwroot/css/site.css
+wwwroot/css/bootstrap/
